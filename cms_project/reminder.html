@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complaint Reminder System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: left;
+      border-bottom: 1px solid #ccc;
+    }
+
+    th {
+      background-color: #2c3e50;
+      color: white;
+    }
+
+    .status {
+      padding: 5px 8px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .pending {
+      background-color: #f1c40f;
+      color: white;
+    }
+
+    .resolved {
+      background-color: #2ecc71;
+      color: white;
+    }
+
+    .reminder {
+      color: red;
+      font-weight: bold;
+      font-size: 13px;
+    }
+
+    .anonymous {
+      font-style: italic;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Complaint Reminder Table</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>USN</th>
+          <th>Subject</th>
+          <th>Date Submitted</th>
+          <th>Status</th>
+          <th>Reminder</th>
+        </tr>
+      </thead>
+      <tbody id="complaintTable"></tbody>
+    </table>
+  </div>
+
+  <script>
+    const complaints = [
+      {
+        usn: "2GI21CS004",
+        subject: "Wi-Fi not working",
+        date: "2025-04-20", // 20 days ago
+        status: "Pending"
+      },
+      {
+        usn: "",
+        subject: "Cleanliness issue",
+        date: "2025-05-01", // 9 days ago
+        status: "Pending"
+      },
+      {
+        usn: "2GI21IS010",
+        subject: "No light in corridor",
+        date: "2025-05-08", // 2 days ago
+        status: "Pending"
+      },
+      {
+        usn: "",
+        subject: "Water supply issue",
+        date: "2025-04-25", // 15 days ago
+        status: "Resolved"
+      }
+    ];
+
+    const tbody = document.getElementById("complaintTable");
+
+    complaints.forEach(complaint => {
+      const row = document.createElement("tr");
+
+      // Calculate days since complaint
+      const submittedDate = new Date(complaint.date);
+      const today = new Date();
+      const diffTime = today - submittedDate;
+      const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
+      const usnCell = document.createElement("td");
+      usnCell.textContent = complaint.usn || "Anonymous";
+      if (!complaint.usn) usnCell.classList.add("anonymous");
+
+      const subjectCell = document.createElement("td");
+      subjectCell.textContent = complaint.subject;
+
+      const dateCell = document.createElement("td");
+      dateCell.textContent = complaint.date;
+
+      const statusCell = document.createElement("td");
+      const statusSpan = document.createElement("span");
+      statusSpan.textContent = complaint.status;
+      statusSpan.classList.add("status");
+      if (complaint.status === "Pending") statusSpan.classList.add("pending");
+      else statusSpan.classList.add("resolved");
+      statusCell.appendChild(statusSpan);
+
+      const reminderCell = document.createElement("td");
+      if (diffDays > 7 && complaint.status !== "Resolved") {
+        reminderCell.innerHTML = `<span class="reminder">Reminder Needed (${diffDays} days ago)</span>`;
+      } else {
+        reminderCell.textContent = "-";
+      }
+
+      row.appendChild(usnCell);
+      row.appendChild(subjectCell);
+      row.appendChild(dateCell);
+      row.appendChild(statusCell);
+      row.appendChild(reminderCell);
+
+      tbody.appendChild(row);
+    });
+  </script>
+</body>
+</html>

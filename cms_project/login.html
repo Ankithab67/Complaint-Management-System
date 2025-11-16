@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CMS | Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Complaint Management System</h2>
+    <div class="tabs">
+      <button class="tab-button active" onclick="showTab('studentLogin')">Student</button>
+      <button class="tab-button" onclick="showTab('committeeLogin')">Committee</button>
+    </div>
+
+    <!-- STUDENT LOGIN -->
+    <div id="studentLogin" class="tab-content active">
+      <form method="POST" action="login.php" class="form-section">
+        <h3>Student Login</h3>
+        <input type="email" name="login_email" placeholder="Email" required />
+        <input type="password" name="login_password" placeholder="Password" required />
+        <div class="forgot-link" onclick="toggleForgotBox('studentForgotBox')">Forgot Password?</div>
+        <div id="studentForgotBox" style="display: none;">
+          <form method="POST" action="forgot_password.php">
+            <input type="email" name="email" placeholder="Enter your registered email" required />
+            <button type="submit">Reset Password</button>
+          </form>
+        </div>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <!-- COMMITTEE LOGIN -->
+    <div id="committeeLogin" class="tab-content">
+      <form method="POST" action="login.php" class="form-section">
+        <h3>Committee Login</h3>
+        <input type="email" name="login_email" placeholder="Email" required />
+        <input type="password" name="login_password" placeholder="Password" required />
+        <div class="forgot-link" onclick="toggleForgotBox('committeeForgotBox')">Forgot Password?</div>
+        <div id="committeeForgotBox" style="display: none;">
+          <form method="POST" action="forgot_password.php">
+            <input type="email" name="email" placeholder="Enter your registered email" required />
+            <button type="submit">Reset Password</button>
+          </form>
+        </div>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function showTab(tabId) {
+      const tabs = document.querySelectorAll('.tab-content');
+      const buttons = document.querySelectorAll('.tab-button');
+      tabs.forEach(tab => tab.classList.remove('active'));
+      buttons.forEach(btn => btn.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      event.target.classList.add('active');
+    }
+
+    function toggleForgotBox(boxId) {
+      const box = document.getElementById(boxId);
+      box.style.display = box.style.display === 'none' ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>

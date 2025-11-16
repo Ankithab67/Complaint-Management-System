@@ -1,0 +1,197 @@
+[2025-05-18 03:16:10] User registered successfully:
+[2025-05-18 03:16:10] User ID: 2
+[2025-05-18 03:16:10] Username: ghj
+[2025-05-18 03:16:10] Role: student
+[2025-05-18 03:16:10] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ghj
+    [role] => student
+)
+
+[2025-05-18 03:18:12] User registered successfully:
+[2025-05-18 03:18:12] User ID: 3
+[2025-05-18 03:18:12] Username: cvb
+[2025-05-18 03:18:12] Role: committee
+[2025-05-18 03:18:12] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 3
+    [username] => cvb
+    [role] => committee
+)
+
+[2025-05-18 03:18:50] User registered successfully:
+[2025-05-18 03:18:50] User ID: 4
+[2025-05-18 03:18:50] Username: nmb
+[2025-05-18 03:18:50] Role: student
+[2025-05-18 03:18:50] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 4
+    [username] => nmb
+    [role] => student
+)
+
+[2025-05-18 03:23:44] User registered successfully:
+[2025-05-18 03:23:44] User ID: 5
+[2025-05-18 03:23:44] Username: fgh
+[2025-05-18 03:23:44] Role: student
+[2025-05-18 03:23:44] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 5
+    [username] => fgh
+    [role] => student
+)
+
+[2025-05-18 03:24:22] User registered successfully:
+[2025-05-18 03:24:22] User ID: 6
+[2025-05-18 03:24:22] Username: plm
+[2025-05-18 03:24:22] Role: committee
+[2025-05-18 03:24:22] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 6
+    [username] => plm
+    [role] => committee
+)
+
+[2025-05-18 11:24:38] User registered successfully:
+[2025-05-18 11:24:38] User ID: 7
+[2025-05-18 11:24:38] Username: hi
+[2025-05-18 11:24:38] Role: committee
+[2025-05-18 11:24:38] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:35:20] User registered successfully:
+[2025-05-18 11:35:20] User ID: 8
+[2025-05-18 11:35:20] Username: hig
+[2025-05-18 11:35:20] Role: committee
+[2025-05-18 11:35:20] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:40:04] User registered successfully:
+[2025-05-18 11:40:04] User ID: 9
+[2025-05-18 11:40:04] Username: hello
+[2025-05-18 11:40:04] Role: student
+[2025-05-18 11:40:04] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 9
+    [username] => hello
+    [role] => student
+)
+
+[2025-05-18 15:32:19] User registered successfully:
+[2025-05-18 15:32:19] User ID: 10
+[2025-05-18 15:32:19] Username: joe
+[2025-05-18 15:32:19] Role: student
+[2025-05-18 15:32:19] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-18 15:35:05] User registered successfully:
+[2025-05-18 15:35:05] User ID: 11
+[2025-05-18 15:35:05] Username: amy
+[2025-05-18 15:35:05] Role: student
+[2025-05-18 15:35:05] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 11
+    [username] => amy
+    [role] => student
+)
+
+[2025-05-18 15:37:15] User registered successfully:
+[2025-05-18 15:37:15] User ID: 12
+[2025-05-18 15:37:15] Username: beck
+[2025-05-18 15:37:15] Role: student
+[2025-05-18 15:37:15] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 12
+    [username] => beck
+    [role] => student
+)
+
+[2025-05-18 15:38:32] User registered successfully:
+[2025-05-18 15:38:32] User ID: 13
+[2025-05-18 15:38:32] Username: harry
+[2025-05-18 15:38:32] Role: student
+[2025-05-18 15:38:32] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 13
+    [username] => harry
+    [role] => student
+)
+
+[2025-05-18 15:40:25] User registered successfully:
+[2025-05-18 15:40:25] User ID: 14
+[2025-05-18 15:40:25] Username: ron
+[2025-05-18 15:40:25] Role: committee
+[2025-05-18 15:40:25] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 10:34:32] User registered successfully:
+[2025-05-22 10:34:32] User ID: 15
+[2025-05-22 10:34:32] Username: ronnnn
+[2025-05-22 10:34:32] Role: committee
+[2025-05-22 10:34:32] Session data: Array
+(
+    [loggedin] => 1
+    [id] => 15
+    [username] => ronnnn
+    [role] => committee
+)
+
+[2025-05-22 10:36:28] Validation passed, attempting to insert user
+[2025-05-22 10:36:28] Attempting to execute SQL statement
+[2025-05-22 10:36:28] User inserted successfully with ID: 16
+[2025-05-22 10:36:28] Session variables set:
+[2025-05-22 10:36:28] loggedin: 1
+[2025-05-22 10:36:28] id: 16
+[2025-05-22 10:36:28] username: ronj
+[2025-05-22 10:36:28] role: committee
+[2025-05-22 10:36:28] About to redirect to dashboard.php
+[2025-05-22 10:37:33] Validation passed, attempting to insert user
+[2025-05-22 10:37:33] Attempting to execute SQL statement
+[2025-05-22 10:37:33] User inserted successfully with ID: 17
+[2025-05-22 10:37:33] Session variables set:
+[2025-05-22 10:37:33] loggedin: 1
+[2025-05-22 10:37:33] id: 17
+[2025-05-22 10:37:33] username: testuser
+[2025-05-22 10:37:33] role: student
+[2025-05-22 10:37:33] About to redirect to dashboard.php
+[2025-05-22 10:40:09] Registration successful - Username: test.user, ID: 18
+[2025-05-22 10:42:49] Registration successful - Username: test, ID: 19
+[2025-05-24 06:43:13] Registration successful - Username: Alex, ID: 20
+[2025-05-24 06:43:13] Registration error: This username is already taken.
+[2025-05-24 06:43:45] Registration successful - Username: ramesh, ID: 21
+[2025-05-24 06:47:08] Registration successful - Username: Prakash, ID: 22
+[2025-05-24 07:45:54] Registration error: Please enter a valid email address.
+[2025-05-24 14:57:23] Registration successful - Username: ron, ID: 2
+[2025-05-24 15:25:22] Registration successful - Username: joe, ID: 3
+[2025-11-16 06:11:32] Registration successful - Username: abc, ID: 4
+[2025-11-16 06:12:43] Registration successful - Username: hjk, ID: 5

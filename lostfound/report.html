@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Back2U | Report Item</title>
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body class="theme-dark">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand"><span class="pin" aria-hidden="true">📍</span><span class="brand-name">Back2U</span></div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="btn btn-link">Home</a>
+        <a href="report.html" class="btn btn-link active">Report Item</a>
+        <a href="listings.html" class="btn btn-link">View Listings</a>
+      </nav>
+      <div class="nav-actions">
+        <label class="switch" title="Toggle theme">
+          <input type="checkbox" id="themeToggle" checked>
+          <span class="slider"></span>
+        </label>
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="signup.html" class="btn btn-primary">Signup</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="report-section">
+      <div class="container">
+        <div class="report-card" role="form" aria-labelledby="reportTitle">
+          <h2 id="reportTitle" class="report-title">Report Item</h2>
+
+          <form id="reportForm" class="report-form" enctype="multipart/form-data" novalidate>
+            <div class="row">
+              <label class="field">
+                <span class="label-text">Item Name</span>
+                <input type="text" name="itemName" id="itemName" required>
+              </label>
+
+              <label class="field">
+                <span class="label-text">Category</span>
+                <select name="category" id="category">
+                  <option>Electronics</option>
+                  <option>Clothing</option>
+                  <option>Documents</option>
+                  <option>Accessories</option>
+                  <option>Other</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="label-text">Description</span>
+              <textarea name="description" id="description" rows="4" placeholder="Give the description of the product Found/Lost..."></textarea>
+            </label>
+
+            <div class="row">
+              <label class="field">
+                <span class="label-text">Date & Time</span>
+                <input type="datetime-local" name="datetime" id="datetime">
+              </label>
+
+              <label class="field">
+                <span class="label-text">Location (Where Lost/Found)</span>
+                <input type="text" name="location" id="location">
+              </label>
+            </div>
+
+            <div class="row">
+              <label class="field">
+                <span class="label-text">Status</span>
+                <select name="status" id="status">
+                  <option value="">-- Select Status --</option>
+                  <option value="lost">Lost</option>
+                  <option value="found">Found</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span class="label-text">Contact Information</span>
+                <input type="text" name="contact" id="contact">
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="label-text">Upload Image (if available)</span>
+              <input type="file" name="image" id="image" accept="image/*">
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-block">Report Item</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p>&copy; <span id="year"></span> Back2U Lost &amp; Found</p></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
+

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Respond to Complaint</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef1f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    .response-container {
+      max-width: 600px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 20px 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 4px;
+      font-weight: 600;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      font-size: 14px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    button {
+      width: 100%;
+      background-color: #2c3e50;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1d2836;
+    }
+
+    #msg {
+      margin-top: 10px;
+      text-align: center;
+      color: green;
+      font-size: 14px;
+    }
+
+    .complaint-preview {
+      background: #f8f8f8;
+      border: 1px solid #ddd;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 12px;
+    }
+
+    .status {
+      font-weight: bold;
+      color: #d35400;
+    }
+
+    .status.resolved {
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <div class="response-container">
+    <h2>Committee Response</h2>
+    <form id="responseForm">
+      
+
+      <!-- Example complaint details (static for now) -->
+      <div class="complaint-preview">
+        <strong>USN:</strong> 4PM23CS999 <br/>
+        <strong>Name:</strong> Priya M<br/>
+        <strong>Subject:</strong> Lab Equipment Issue<br/>
+        <strong>Description:</strong> The CSE lab has malfunctioning monitors and no UPS support.<br/>
+        <strong>Status:</strong> <span class="status resolved">Resolved</span>
+      </div>
+
+      <label for="committeeResponse">Your Response</label>
+      <textarea id="committeeResponse" placeholder="Enter response to the complaint..." required>
+We apologize for the inconvenience. After reviewing the complaint, the lab equipment (monitors) are being replaced. A UPS system will also be installed in the CSE lab this week to ensure proper backup during power cuts. We appreciate your patience and feedback.
+      </textarea>
+
+      <button type="submit">Submit Response</button>
+    </form>
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    document.getElementById("responseForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      // Just showing success message; real backend would go here
+      document.getElementById("msg").textContent = "Response submitted successfully.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>

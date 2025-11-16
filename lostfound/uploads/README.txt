@@ -1,0 +1,1 @@
+Place uploaded images here. The app will create a small placeholder file `charger.jpg` automatically when needed.

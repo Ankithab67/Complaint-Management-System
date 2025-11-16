@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>View Complaints</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 20px 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2c3e50;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #2c3e50;
+      color: #fff;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .status {
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.9em;
+      color: white;
+      display: inline-block;
+    }
+
+    .pending {
+      background-color: #f39c12;
+    }
+
+    .resolved {
+      background-color: #27ae60;
+    }
+
+    .in-progress {
+      background-color: #2980b9;
+    }
+
+    .anonymous {
+      font-style: italic;
+      color: #7f8c8d;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Student Complaints</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>USN</th>
+          <th>Subject</th>
+          <th>Description</th>
+          <th>Status</th>
+          <th>Submitted On</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>4PM23CS045</td>
+          <td>Wi-Fi not working</td>
+          <td>Wi-Fi in Block B is down since morning.</td>
+          <td><span class="status pending">Pending</span></td>
+          <td>2025-05-07</td>
+        </tr>
+        <tr>
+          <td>4PM23EC022</td>
+          <td>Water leakage</td>
+          <td>Leakage near Lab 2 causing floor to be slippery.</td>
+          <td><span class="status in-progress">In Progress</span></td>
+          <td>2025-05-06</td>
+        </tr>
+        <tr>
+          <td>Anonymous</td>
+          <td>Power outage in hostel</td>
+          <td>No electricity in Hostel Block D since last night.</td>
+          <td><span class="status pending">Pending</span></td>
+          <td>2025-05-03</td>
+        </tr>
+        <tr>
+          <td>4PM23ME011</td>
+          <td>Broken chair in classroom</td>
+          <td>Chair in M3 classroom has sharp edges and is dangerous.</td>
+          <td><span class="status resolved">Resolved</span></td>
+          <td>2025-05-04</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

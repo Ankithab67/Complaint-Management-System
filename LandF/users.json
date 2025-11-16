@@ -1,0 +1,49 @@
+[
+    {
+        "id": "u6908d5ea014752.41791067",
+        "name": "jane doe",
+        "email": "janedoe@gmail.com",
+        "password": "$2y$10$.GWT6.NSriQD6hluedskweksV6pte9CJZ6zqsrXrvwBAxmlcNE2pG",
+        "created_at": "2025-11-03T16:18:50+00:00",
+        "role": "admin"
+    },
+    {
+        "id": "u6908ddaa748c13.96833724",
+        "name": "dhanya",
+        "email": "rekhams78@gmail.com",
+        "password": "$2y$10$8h9s7k8i6K6LDjGJdRtuheqgDNHu\/yGkHGEaJGnSNDHKitHp5LsAy",
+        "created_at": "2025-11-03T16:51:54+00:00"
+    },
+    {
+        "id": "u6908e769702ff2.22053688",
+        "name": "dhanyapt",
+        "email": "rekhams7876@gmail.com",
+        "password": "$2y$10$H75q3UAzXNGQHr7cYFZSTuX9Zb8xdrZIOOiGVr0sGBTn.Gk5Nj1yy",
+        "created_at": "2025-11-03T17:33:29+00:00",
+        "role": "user"
+    },
+    {
+        "id": "u690f5456310505.79689487",
+        "name": "ankitha",
+        "email": "ankithab21072005@gmail.com",
+        "password": "$2y$10$TmtLf\/9ZkMXkrPcKIJfyQu6F3ir.AuXgy12bFVU.UKCCcyEZaIMPG",
+        "created_at": "2025-11-08T14:31:50+00:00",
+        "role": "user"
+    },
+    {
+        "id": "u6911e3d29ff901.51620590",
+        "name": "user",
+        "email": "user@gmail.com",
+        "password": "$2y$10$qfs8HqwY7r2DUBXm2OWCoOJMWJ2o5f8o9wFdRP4R6otn3C4vhLNBW",
+        "created_at": "2025-11-10T13:08:34+00:00",
+        "role": "user"
+    },
+    {
+        "id": "u6911f0516a0f11.85741517",
+        "name": "user1",
+        "email": "user1@gmail.com",
+        "password": "$2y$10$9vTc1xPRDJbuOXLU4lADguIf\/QcOAb2NK\/PLOVkbLHYp1c8ceE3G.",
+        "created_at": "2025-11-10T14:01:53+00:00",
+        "role": "user"
+    }
+]

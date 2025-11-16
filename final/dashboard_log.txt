@@ -1,0 +1,6988 @@
+
+--------------------------------------------------
+[2025-05-18 03:18:12] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 3
+    [username] => cvb
+    [role] => committee
+)
+
+[2025-05-18 03:18:12] Access granted for user: cvb
+User role: committee
+User ID: 3
+
+
+--------------------------------------------------
+[2025-05-18 03:18:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 4
+    [username] => nmb
+    [role] => student
+)
+
+[2025-05-18 03:18:50] Access granted for user: nmb
+User role: student
+User ID: 4
+
+
+--------------------------------------------------
+[2025-05-18 03:21:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 4
+    [username] => nmb
+    [role] => student
+)
+
+[2025-05-18 03:21:43] Access granted for user: nmb
+User role: student
+User ID: 4
+
+
+--------------------------------------------------
+[2025-05-18 03:21:51] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 4
+    [username] => nmb
+    [role] => student
+)
+
+[2025-05-18 03:21:51] Access granted for user: nmb
+User role: student
+User ID: 4
+
+
+--------------------------------------------------
+[2025-05-18 03:21:51] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 4
+    [username] => nmb
+    [role] => student
+)
+
+[2025-05-18 03:21:51] Access granted for user: nmb
+User role: student
+User ID: 4
+
+
+--------------------------------------------------
+[2025-05-18 03:23:44] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 5
+    [username] => fgh
+    [role] => student
+)
+
+[2025-05-18 03:23:44] Access granted for user: fgh
+User role: student
+User ID: 5
+
+
+--------------------------------------------------
+[2025-05-18 03:24:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 6
+    [username] => plm
+    [role] => committee
+)
+
+[2025-05-18 03:24:22] Access granted for user: plm
+User role: committee
+User ID: 6
+
+
+--------------------------------------------------
+[2025-05-18 03:24:52] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 6
+    [username] => plm
+    [role] => committee
+)
+
+[2025-05-18 03:24:52] Access granted for user: plm
+User role: committee
+User ID: 6
+
+
+--------------------------------------------------
+[2025-05-18 09:45:34] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 6
+    [username] => plm
+    [role] => committee
+)
+
+[2025-05-18 09:45:34] Access granted for user: plm
+User role: committee
+User ID: 6
+
+
+--------------------------------------------------
+[2025-05-18 09:45:36] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 6
+    [username] => plm
+    [role] => committee
+)
+
+[2025-05-18 09:45:36] Access granted for user: plm
+User role: committee
+User ID: 6
+
+
+--------------------------------------------------
+[2025-05-18 09:45:37] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 6
+    [username] => plm
+    [role] => committee
+)
+
+[2025-05-18 09:45:37] Access granted for user: plm
+User role: committee
+User ID: 6
+
+
+--------------------------------------------------
+[2025-05-18 09:46:03] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 6
+    [username] => plm
+    [role] => committee
+)
+
+[2025-05-18 09:46:03] Access granted for user: plm
+User role: committee
+User ID: 6
+
+
+--------------------------------------------------
+[2025-05-18 11:24:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:24:38] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:24:51] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:24:51] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:24:53] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:24:53] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:32:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:32:22] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:32:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:32:22] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:32:23] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:32:23] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:32:23] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:32:23] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:32:36] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:32:36] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:34:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:34:40] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:34:41] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 7
+    [username] => hi
+    [role] => committee
+)
+
+[2025-05-18 11:34:41] Access granted for user: hi
+User role: committee
+User ID: 7
+
+
+--------------------------------------------------
+[2025-05-18 11:35:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:35:20] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:37:44] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:37:44] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:39:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:39:11] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:39:17] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:39:17] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:39:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:39:19] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:39:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:39:19] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:39:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:39:19] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:39:23] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:39:23] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:39:24] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:39:24] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:40:04] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 9
+    [username] => hello
+    [role] => student
+)
+
+[2025-05-18 11:40:04] Access granted for user: hello
+User role: student
+User ID: 9
+
+
+--------------------------------------------------
+[2025-05-18 11:40:30] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 9
+    [username] => hello
+    [role] => student
+)
+
+[2025-05-18 11:40:30] Access granted for user: hello
+User role: student
+User ID: 9
+
+
+--------------------------------------------------
+[2025-05-18 11:40:30] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 9
+    [username] => hello
+    [role] => student
+)
+
+[2025-05-18 11:40:30] Access granted for user: hello
+User role: student
+User ID: 9
+
+
+--------------------------------------------------
+[2025-05-18 11:40:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 9
+    [username] => hello
+    [role] => student
+)
+
+[2025-05-18 11:40:49] Access granted for user: hello
+User role: student
+User ID: 9
+
+
+--------------------------------------------------
+[2025-05-18 11:40:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 9
+    [username] => hello
+    [role] => student
+)
+
+[2025-05-18 11:40:50] Access granted for user: hello
+User role: student
+User ID: 9
+
+
+--------------------------------------------------
+[2025-05-18 11:41:05] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 9
+    [username] => hello
+    [role] => student
+)
+
+[2025-05-18 11:41:05] Access granted for user: hello
+User role: student
+User ID: 9
+
+
+--------------------------------------------------
+[2025-05-18 11:41:05] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 9
+    [username] => hello
+    [role] => student
+)
+
+[2025-05-18 11:41:05] Access granted for user: hello
+User role: student
+User ID: 9
+
+
+--------------------------------------------------
+[2025-05-18 11:41:34] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:41:34] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:41:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:41:47] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:41:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:41:50] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:41:52] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:41:52] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:41:53] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:41:53] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:42:42] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:42:42] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:42:44] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:42:44] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:42:46] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:42:46] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:42:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:42:47] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:42:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:42:47] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:42:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:42:49] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:45:27] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:45:27] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:45:28] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:45:28] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:45:28] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:45:28] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:45:28] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:45:28] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:46:15] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:46:15] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 11:46:52] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 8
+    [username] => hig
+    [role] => committee
+)
+
+[2025-05-18 11:46:52] Access granted for user: hig
+User role: committee
+User ID: 8
+
+
+--------------------------------------------------
+[2025-05-18 15:32:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-18 15:32:19] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-18 15:33:34] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-18 15:33:34] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-18 15:33:34] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-18 15:33:34] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-18 15:34:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-18 15:34:22] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-18 15:34:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-18 15:34:22] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-18 15:35:05] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 11
+    [username] => amy
+    [role] => student
+)
+
+[2025-05-18 15:35:05] Access granted for user: amy
+User role: student
+User ID: 11
+
+
+--------------------------------------------------
+[2025-05-18 15:35:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 11
+    [username] => amy
+    [role] => student
+)
+
+[2025-05-18 15:35:11] Access granted for user: amy
+User role: student
+User ID: 11
+
+
+--------------------------------------------------
+[2025-05-18 15:36:02] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 11
+    [username] => amy
+    [role] => student
+)
+
+[2025-05-18 15:36:02] Access granted for user: amy
+User role: student
+User ID: 11
+
+
+--------------------------------------------------
+[2025-05-18 15:36:02] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 11
+    [username] => amy
+    [role] => student
+)
+
+[2025-05-18 15:36:02] Access granted for user: amy
+User role: student
+User ID: 11
+
+
+--------------------------------------------------
+[2025-05-18 15:36:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 11
+    [username] => amy
+    [role] => student
+)
+
+[2025-05-18 15:36:40] Access granted for user: amy
+User role: student
+User ID: 11
+
+
+--------------------------------------------------
+[2025-05-18 15:36:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 11
+    [username] => amy
+    [role] => student
+)
+
+[2025-05-18 15:36:40] Access granted for user: amy
+User role: student
+User ID: 11
+
+
+--------------------------------------------------
+[2025-05-18 15:37:15] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 12
+    [username] => beck
+    [role] => student
+)
+
+[2025-05-18 15:37:15] Access granted for user: beck
+User role: student
+User ID: 12
+
+
+--------------------------------------------------
+[2025-05-18 15:37:56] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 12
+    [username] => beck
+    [role] => student
+)
+
+[2025-05-18 15:37:56] Access granted for user: beck
+User role: student
+User ID: 12
+
+
+--------------------------------------------------
+[2025-05-18 15:37:56] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 12
+    [username] => beck
+    [role] => student
+)
+
+[2025-05-18 15:37:56] Access granted for user: beck
+User role: student
+User ID: 12
+
+
+--------------------------------------------------
+[2025-05-18 15:38:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 13
+    [username] => harry
+    [role] => student
+)
+
+[2025-05-18 15:38:32] Access granted for user: harry
+User role: student
+User ID: 13
+
+
+--------------------------------------------------
+[2025-05-18 15:39:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 13
+    [username] => harry
+    [role] => student
+)
+
+[2025-05-18 15:39:32] Access granted for user: harry
+User role: student
+User ID: 13
+
+
+--------------------------------------------------
+[2025-05-18 15:39:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 13
+    [username] => harry
+    [role] => student
+)
+
+[2025-05-18 15:39:32] Access granted for user: harry
+User role: student
+User ID: 13
+
+
+--------------------------------------------------
+[2025-05-18 15:39:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-18 15:39:50] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-18 15:40:25] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:40:25] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:40:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:40:49] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:41:00] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:41:00] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:41:58] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:41:58] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:42:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:42:49] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:46:01] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:46:01] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:51:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:51:20] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:51:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:51:50] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:51:57] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:51:57] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:54:17] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:54:17] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:54:18] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:54:18] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:54:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:54:19] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:54:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:54:19] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:54:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:54:19] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:56:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:56:21] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:56:28] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:56:28] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:58:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:58:21] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:58:56] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:58:56] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:59:00] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:59:00] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:59:10] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:59:10] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:59:16] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:59:16] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-18 15:59:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-18 15:59:20] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 01:55:44] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 01:55:44] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 01:57:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 01:57:22] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 01:58:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-19 01:58:11] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-19 01:58:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-19 01:58:43] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-19 08:08:42] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 08:08:42] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 08:09:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 08:09:09] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 08:24:57] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-19 08:24:57] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-19 08:25:30] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-19 08:25:30] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-19 08:25:30] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-19 08:25:30] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-19 08:25:58] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-19 08:25:58] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-19 08:26:12] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 08:26:12] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 08:30:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 08:30:40] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 08:31:44] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 08:31:44] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 08:31:56] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 08:31:56] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 08:32:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 08:32:09] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-19 08:32:14] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-19 08:32:14] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 07:19:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-21 07:19:08] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-21 07:19:30] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 07:19:30] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 07:19:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 07:19:43] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 07:20:18] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-21 07:20:18] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-21 07:20:39] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-21 07:20:39] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-21 07:20:48] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 07:20:48] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 07:21:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 07:21:19] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 07:21:52] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 07:21:52] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 12:54:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-21 12:54:29] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-21 12:57:27] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-21 12:57:27] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-21 12:57:41] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 12:57:41] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 13:00:25] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 13:00:25] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 13:01:54] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 13:01:54] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 13:11:16] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-21 13:11:16] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-21 13:11:56] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-21 13:11:56] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-21 13:12:12] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 13:12:12] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 13:13:07] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 13:13:07] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-21 13:13:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-21 13:13:38] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 10:23:58] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 10:23:58] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 10:24:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 10:24:50] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 10:25:14] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 10:25:14] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 10:25:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:25:47] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:08] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:09] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:09] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:09] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:09] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:17] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:17] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:17] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:17] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:18] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:18] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:18] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:18] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:19] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:19] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:19] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:20] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:20] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:27:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 10:27:20] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 10:42:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 18
+    [username] => test.user
+    [role] => student
+)
+
+[2025-05-22 10:42:19] Access granted for user: test.user
+User role: student
+User ID: 18
+
+
+--------------------------------------------------
+[2025-05-22 10:42:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 19
+    [username] => test
+    [role] => student
+)
+
+[2025-05-22 10:42:49] Access granted for user: test
+User role: student
+User ID: 19
+
+
+--------------------------------------------------
+[2025-05-22 10:42:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 19
+    [username] => test
+    [role] => student
+)
+
+[2025-05-22 10:42:59] Access granted for user: test
+User role: student
+User ID: 19
+
+
+--------------------------------------------------
+[2025-05-22 10:42:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 19
+    [username] => test
+    [role] => student
+)
+
+[2025-05-22 10:42:59] Access granted for user: test
+User role: student
+User ID: 19
+
+
+--------------------------------------------------
+[2025-05-22 10:43:12] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 10:43:12] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 10:43:26] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 10:43:26] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 10:43:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 10:43:29] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 10:43:35] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 10:43:35] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:02:05] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:02:05] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:05:54] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:05:54] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:06:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:06:11] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:06:16] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:06:16] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:06:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:06:22] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:09:15] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:09:15] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:11:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:11:11] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:14:15] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:14:15] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:16:26] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:16:26] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:17:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:17:43] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:19:25] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:19:25] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:06] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:06] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:18] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:18] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:19] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:19] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:19] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:20] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:20] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:38] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:42] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:42] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:20:46] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:20:46] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:21:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=11
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:21:22] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:21:35] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=12
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:21:35] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:22:00] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:22:00] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:22:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:22:09] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:04] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:04] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:05] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:05] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:07] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:07] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:08] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:10] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:10] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:15] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:15] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:25] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:25] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:29] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:32] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:33] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:33] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:37] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:37] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:38] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:40] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=13
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:50] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:54] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:54] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:25:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:25:59] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:27:37] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:27:37] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:27:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:27:43] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:27:53] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:27:53] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:27:55] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:27:55] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:27:57] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:27:57] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:28:06] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:28:06] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:31:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:31:20] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:31:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:31:21] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:31:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:31:21] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:31:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:31:21] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:31:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:31:29] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:31:33] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:31:33] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:31:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:31:38] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:35:07] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:35:07] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:36:17] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:36:17] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:36:28] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:36:28] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:36:36] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:36:36] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:37:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:37:47] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:59:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:59:29] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:59:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:59:32] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:59:35] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:59:35] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:59:37] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:59:37] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 11:59:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 11:59:43] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:12:48] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:12:48] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:12:54] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:12:54] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:12:55] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:12:55] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:12:57] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:12:57] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:12:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:12:59] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:13:18] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=13
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:13:18] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:13:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=12
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:13:40] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:13:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:13:47] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:13:48] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:13:48] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:14:35] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 12:14:35] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 12:14:45] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 12:14:45] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 12:15:00] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 12:15:00] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 12:15:13] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 12:15:13] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 12:18:00] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 12:18:00] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 12:20:34] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 12:20:34] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 12:20:54] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 12
+    [username] => beck
+    [role] => student
+)
+
+[2025-05-22 12:20:54] Access granted for user: beck
+User role: student
+User ID: 12
+
+
+--------------------------------------------------
+[2025-05-22 12:21:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 13
+    [username] => harry
+    [role] => student
+)
+
+[2025-05-22 12:21:32] Access granted for user: harry
+User role: student
+User ID: 13
+
+
+--------------------------------------------------
+[2025-05-22 16:13:06] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 16:13:06] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 16:15:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 16:15:21] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 16:15:45] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:15:45] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:17:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:17:32] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:17:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:17:32] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:17:33] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:17:33] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:17:33] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:17:33] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:39] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:39] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:39] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:39] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:40] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:40] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:40] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:40] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:42] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:42] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:45] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:45] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:19:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:19:59] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:20:01] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:20:01] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:23:28] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 16:23:28] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 16:24:16] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:24:16] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 16:26:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 16:26:22] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 17:51:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 17:51:22] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 17:51:26] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 17:51:26] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 17:51:27] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 17:51:27] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 17:53:01] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 17:53:01] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 17:57:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 17:57:09] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-22 18:53:44] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 18:53:44] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 18:53:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 18:53:49] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 18:53:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 18:53:50] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 18:53:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-22 18:53:59] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-22 18:54:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-22 18:54:09] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-23 04:53:36] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-23 04:53:36] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-23 04:54:02] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-23 04:54:02] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-23 04:54:25] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-23 04:54:25] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-23 04:54:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-23 04:54:38] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-23 04:54:41] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-23 04:54:41] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-23 04:54:42] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-23 04:54:42] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-23 04:54:45] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-23 04:54:45] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-23 04:54:48] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-23 04:54:48] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-23 04:54:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-23 04:54:49] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-23 04:54:51] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-23 04:54:51] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 04:51:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 04:51:11] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 04:52:03] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 04:52:03] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 04:53:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 04:53:08] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 04:54:12] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 04:54:12] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 05:59:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 05:59:21] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 05:59:25] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 05:59:25] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 05:59:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 05:59:29] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 05:59:30] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 05:59:30] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 05:59:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 05:59:32] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 05:59:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 05:59:47] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 06:43:45] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 21
+    [username] => ramesh
+    [role] => student
+)
+
+[2025-05-24 06:43:45] Access granted for user: ramesh
+User role: student
+User ID: 21
+
+
+--------------------------------------------------
+[2025-05-24 06:45:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 21
+    [username] => ramesh
+    [role] => student
+)
+
+[2025-05-24 06:45:38] Access granted for user: ramesh
+User role: student
+User ID: 21
+
+
+--------------------------------------------------
+[2025-05-24 06:45:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 21
+    [username] => ramesh
+    [role] => student
+)
+
+[2025-05-24 06:45:38] Access granted for user: ramesh
+User role: student
+User ID: 21
+
+
+--------------------------------------------------
+[2025-05-24 06:45:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 21
+    [username] => ramesh
+    [role] => student
+)
+
+[2025-05-24 06:45:50] Access granted for user: ramesh
+User role: student
+User ID: 21
+
+
+--------------------------------------------------
+[2025-05-24 06:47:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 06:47:08] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 06:47:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 06:47:20] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 06:47:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 06:47:22] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 06:47:23] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 06:47:23] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:04:13] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:04:13] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:04:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:04:47] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:05:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:05:21] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:06:04] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:06:04] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:06:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=14
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:06:09] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:06:13] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:06:13] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:06:16] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:06:16] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:06:17] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:06:17] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:06:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 22
+    [username] => Prakash
+    [role] => committee
+)
+
+[2025-05-24 07:06:19] Access granted for user: Prakash
+User role: committee
+User ID: 22
+
+
+--------------------------------------------------
+[2025-05-24 07:06:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:06:29] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:06:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 21
+    [username] => ramesh
+    [role] => student
+)
+
+[2025-05-24 07:06:50] Access granted for user: ramesh
+User role: student
+User ID: 21
+
+
+--------------------------------------------------
+[2025-05-24 07:07:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:07:11] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:08:06] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 21
+    [username] => ramesh
+    [role] => student
+)
+
+[2025-05-24 07:08:06] Access granted for user: ramesh
+User role: student
+User ID: 21
+
+
+--------------------------------------------------
+[2025-05-24 07:08:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:08:20] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:09:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:09:19] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:17:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:17:38] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:18:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:18:50] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:19:01] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:19:01] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:19:15] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:19:15] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:19:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=11
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:19:32] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:19:39] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:19:39] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:32:04] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:32:04] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:33:46] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=12
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:33:46] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:33:55] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:33:55] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:34:01] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:34:01] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:34:01] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:34:01] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:34:04] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:34:04] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:34:06] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:34:06] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:34:16] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=12
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:34:16] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:35:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:35:09] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:35:58] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:35:58] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:41:50] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:41:50] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:42:18] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:42:18] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:42:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:42:59] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:43:03] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:43:03] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:43:04] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:43:04] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:43:04] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:43:04] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:46:21] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:46:21] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:47:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:47:38] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:47:39] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:47:39] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:47:51] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=12
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 07:47:51] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 07:48:02] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:48:02] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:48:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:48:20] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 07:55:14] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 07:55:14] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:01:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:01:38] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:01:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:01:59] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:02:01] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:02:01] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:02:03] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:02:03] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:02:06] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:02:06] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:02:07] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=resolved
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:02:07] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:02:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:02:11] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:02:12] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:02:12] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:11:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:11:59] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:13:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:13:29] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:13:30] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:13:30] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:13:30] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:13:30] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:15:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:15:09] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:15:10] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:15:10] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:15:10] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:15:10] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:15:10] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:15:10] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:18:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=resolved
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:18:08] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:18:36] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:18:36] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:18:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:18:43] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:19:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:19:08] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:28:44] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=15
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+    [last_regeneration] => 1748096594
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 14:28:44] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:28:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+    [last_regeneration] => 1748096594
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 14:28:59] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:34:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=15
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+    [last_regeneration] => 1748096594
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 14:34:40] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:35:33] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:35:33] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:35:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:35:49] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:36:07] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=15
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+    [last_regeneration] => 1748097351
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 14:36:07] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:38:20] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaint.php?id=15
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 14
+    [username] => ron
+    [role] => committee
+    [last_regeneration] => 1748097351
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 14:38:20] Access granted for user: ron
+User role: committee
+User ID: 14
+
+
+--------------------------------------------------
+[2025-05-24 14:38:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:38:32] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:42:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:42:09] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:42:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:42:11] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:44:46] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:44:46] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:46:29] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:46:29] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:49:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:49:38] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:50:05] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:50:05] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:52:52] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:52:52] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:53:19] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:53:19] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:53:41] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:53:41] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:53:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: Not set
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:53:47] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:55:25] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:55:25] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:55:25] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:55:25] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:55:26] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:55:26] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:55:26] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 14:55:26] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:55:51] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?success=1
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 10
+    [username] => joe
+    [role] => student
+    [last_regeneration] => 1748098551
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 14:55:51] Access granted for user: joe
+User role: student
+User ID: 10
+
+
+--------------------------------------------------
+[2025-05-24 14:57:23] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:57:23] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:57:26] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:57:26] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:57:27] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:57:27] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:57:28] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=pending
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:57:28] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:57:40] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:57:40] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:57:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:57:43] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:57:47] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: Not set
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:57:47] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:58:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:58:59] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:58:59] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:58:59] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 14:59:00] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 14:59:00] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:21:36] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:21:36] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:21:37] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:21:37] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:21:38] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:21:38] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:24:09] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:24:09] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:24:10] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:24:10] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:24:11] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:24:11] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:25:22] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 3
+    [username] => joe
+    [role] => student
+)
+
+[2025-05-24 15:25:22] Access granted for user: joe
+User role: student
+User ID: 3
+
+
+--------------------------------------------------
+[2025-05-24 15:26:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?success=1
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 3
+    [username] => joe
+    [role] => student
+    [last_regeneration] => 1748100368
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 15:26:08] Access granted for user: joe
+User role: student
+User ID: 3
+
+
+--------------------------------------------------
+[2025-05-24 15:29:52] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 3
+    [username] => joe
+    [role] => student
+    [last_regeneration] => 1748100368
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 15:29:52] Access granted for user: joe
+User role: student
+User ID: 3
+
+
+--------------------------------------------------
+[2025-05-24 15:31:51] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 3
+    [username] => joe
+    [role] => student
+    [last_regeneration] => 1748100368
+    [user_agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+)
+
+[2025-05-24 15:31:51] Access granted for user: joe
+User role: student
+User ID: 3
+
+
+--------------------------------------------------
+[2025-05-24 15:32:03] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/login.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:32:03] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:32:07] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=all
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:32:07] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-05-24 15:32:08] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php?filter=all
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 2
+    [username] => ron
+    [role] => committee
+)
+
+[2025-05-24 15:32:08] Access granted for user: ron
+User role: committee
+User ID: 2
+
+
+--------------------------------------------------
+[2025-11-16 06:11:32] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/FINAL/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 4
+    [username] => abc
+    [role] => student
+)
+
+[2025-11-16 06:11:32] Access granted for user: abc
+User role: student
+User ID: 4
+
+
+--------------------------------------------------
+[2025-11-16 06:12:04] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/view_complaints.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 4
+    [username] => abc
+    [role] => student
+)
+
+[2025-11-16 06:12:04] Access granted for user: abc
+User role: student
+User ID: 4
+
+
+--------------------------------------------------
+[2025-11-16 06:12:43] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/register.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 5
+    [username] => hjk
+    [role] => committee
+)
+
+[2025-11-16 06:12:43] Access granted for user: hjk
+User role: committee
+User ID: 5
+
+
+--------------------------------------------------
+[2025-11-16 06:12:49] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php?filter=pending
+HTTP_REFERER: http://localhost/final/dashboard.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 5
+    [username] => hjk
+    [role] => committee
+)
+
+[2025-11-16 06:12:49] Access granted for user: hjk
+User role: committee
+User ID: 5
+
+
+--------------------------------------------------
+[2025-11-16 06:12:57] Dashboard access attempt
+REQUEST_URI: /final/dashboard.php
+HTTP_REFERER: http://localhost/final/upcoming_reminders.php
+Session data: Array
+(
+    [loggedin] => 1
+    [id] => 5
+    [username] => hjk
+    [role] => committee
+)
+
+[2025-11-16 06:12:57] Access granted for user: hjk
+User role: committee
+User ID: 5
+

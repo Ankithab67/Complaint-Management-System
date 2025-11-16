@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Complaint Summary</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .summary-container {
+      max-width: 900px;
+      margin: auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #2c3e50;
+      color: white;
+    }
+
+    .status {
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .pending {
+      background-color: #f1c40f;
+      color: #fff;
+    }
+
+    .in-progress {
+      background-color: #3498db;
+      color: #fff;
+    }
+
+    .resolved {
+      background-color: #2ecc71;
+      color: #fff;
+    }
+
+    .anonymous {
+      font-style: italic;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="summary-container">
+    <h2>Complaint Summary</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>USN</th>
+          <th>Subject</th>
+          <th>Description</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="complaintTable">
+        <!-- Complaints will be inserted here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const complaints = [
+      {
+        usn: "2GI21CS001",
+        subject: "Wi-Fi not working",
+        description: "Internet access is down in Block C since yesterday.",
+        status: "Pending"
+      },
+      {
+        usn: "",
+        subject: "Food quality in canteen",
+        description: "Meals served during lunch are stale and cold.",
+        status: "In Progress"
+      },
+      {
+        usn: "2GI21IS003",
+        subject: "Projector not working",
+        description: "The projector in Classroom 401 is broken.",
+        status: "Resolved"
+      },
+      {
+        usn: "",
+        subject: "Water leakage in washroom",
+        description: "Water leaking in boys' washroom, 2nd floor.",
+        status: "Pending"
+      }
+    ];
+
+    const tbody = document.getElementById("complaintTable");
+
+    complaints.forEach(c => {
+      const row = document.createElement("tr");
+
+      const usnCell = document.createElement("td");
+      usnCell.textContent = c.usn ? c.usn : "Anonymous";
+      if (!c.usn) usnCell.classList.add("anonymous");
+
+      const subjectCell = document.createElement("td");
+      subjectCell.textContent = c.subject;
+
+      const descCell = document.createElement("td");
+      descCell.textContent = c.description;
+
+      const statusCell = document.createElement("td");
+      const span = document.createElement("span");
+      span.textContent = c.status;
+      span.classList.add("status");
+
+      if (c.status === "Pending") span.classList.add("pending");
+      else if (c.status === "In Progress") span.classList.add("in-progress");
+      else if (c.status === "Resolved") span.classList.add("resolved");
+
+      statusCell.appendChild(span);
+
+      row.appendChild(usnCell);
+      row.appendChild(subjectCell);
+      row.appendChild(descCell);
+      row.appendChild(statusCell);
+
+      tbody.appendChild(row);
+    });
+  </script>
+</body>
+</html>
